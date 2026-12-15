@@ -2,7 +2,7 @@
 
 ### ​🥷 Desenvolvedor De Software
 
- Olá! Sou o Carlos, mas chamado por alguns de "DuDu", sou estudante do 2º ano de Análise 
+ Olá! Sou o Carlos, mas chamado por alguns de "DuDu", sou estudante do 3º ano de Análise 
 e Desenvolvimento de Sistemas (ADS).
 
  Estou começando agora na área de tecnologia, e atualmente atuo como estagiário 
